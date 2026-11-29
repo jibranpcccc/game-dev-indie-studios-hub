@@ -1,5 +1,24 @@
 [
   {
+    "id": "unity-reddit-10",
+    "title": "r/gameDevClassifieds Talent Marketplace",
+    "platform": "Reddit",
+    "category": "unity",
+    "memberCount": "120,000+ members",
+    "description": "Talent marketplace connecting indie studios with 3D modelers, concept artists, programmers, sound designers, and QA testers.",
+    "joinUrl": "https://www.reddit.com/r/gameDevClassifieds/",
+    "tags": [
+      "unity",
+      "reddit",
+      "jobs",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-29"
+  },
+  {
     "id": "game-jams-reddit-9",
     "title": "r/IndieDev Solo & Studio Creators",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-26"
   },
   {
@@ -867,24 +886,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "unity-reddit-10",
-    "title": "r/gameDevClassifieds Talent Marketplace",
-    "platform": "Reddit",
-    "category": "unity",
-    "memberCount": "120,000+ members",
-    "description": "Talent marketplace connecting indie studios with 3D modelers, concept artists, programmers, sound designers, and QA testers.",
-    "joinUrl": "https://www.reddit.com/r/gameDevClassifieds/",
-    "tags": [
-      "unity",
-      "reddit",
-      "jobs",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "game-jams-reddit-11",
