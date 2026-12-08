@@ -1,5 +1,24 @@
 [
   {
+    "id": "pixel-art-reddit-15",
+    "title": "r/lowpoly Stylized 3D Artistry",
+    "platform": "Reddit",
+    "category": "pixel art",
+    "memberCount": "140,000+ members",
+    "description": "Artistic showcase for flat-shaded, low-polygon retro models, stylized environments, and performance-friendly mobile assets.",
+    "joinUrl": "https://www.reddit.com/r/lowpoly/",
+    "tags": [
+      "pixel-art",
+      "reddit",
+      "lowpoly",
+      "verified"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "id": "pixel-art-reddit-14",
     "title": "r/gamemaker 2D Studio Collective",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07"
   },
   {
@@ -962,24 +981,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "pixel-art-reddit-15",
-    "title": "r/lowpoly Stylized 3D Artistry",
-    "platform": "Reddit",
-    "category": "pixel art",
-    "memberCount": "140,000+ members",
-    "description": "Artistic showcase for flat-shaded, low-polygon retro models, stylized environments, and performance-friendly mobile assets.",
-    "joinUrl": "https://www.reddit.com/r/lowpoly/",
-    "tags": [
-      "pixel-art",
-      "reddit",
-      "lowpoly",
-      "verified"
-    ],
-    "verified": true,
-    "featured": true,
-    "isTodaysPick": false
   },
   {
     "id": "unity-reddit-16",
